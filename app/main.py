@@ -1,5 +1,7 @@
 """Minimal API for DevOps presentation demo (CI/CD + containers)."""
 
+import utils.transport
+import utils.session
 from flask import Flask
 
 app = Flask(__name__)
